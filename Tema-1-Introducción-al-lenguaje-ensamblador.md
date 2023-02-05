@@ -1,5 +1,9 @@
 ## 1.1 Importancia de la programación en lenguaje ensamblador.
 
+¿Qué es el lenguaje ensamblador?
+
+El lenguaje ensamblador expresa las instrucciones de una forma más natural al hombre a la vez que muy cercana al microcontrolador, ya que cada una de esas instrucciones se corresponde con otra en código máquina.
+
 
 
 1.2 El procesador y sus registros internos.
