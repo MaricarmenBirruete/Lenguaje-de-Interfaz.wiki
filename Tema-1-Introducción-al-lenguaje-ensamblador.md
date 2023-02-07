@@ -57,6 +57,15 @@ La memoria RAM tiene dos características que la diferencian del resto de tipos 
 
 ![](https://st1.uvnimg.com/dims4/default/cf373c7/2147483647/thumbnail/1240x698/quality/75/?url=https%3A%2F%2Fuvn-brightspot.s3.amazonaws.com%2Fassets%2Fvixes%2Fbtg%2Ftech.batanga.com%2Ffiles%2FPorque-es-importante-la-memoria-RAM-2.jpg)
 
+## Tipos de Memoria RAM
+**SRAM** Se instalan sin necesidad de inclinarnos con respecto a la placa base. 
+Se caracterizan por que el módulo tiene dos muescas.
+El número total de contactos es de 168. Pueden ofrecer una velocidad entre 66 y 133MHZ.
+![](https://www.areatecnologia.com/images/sdram.gif)
+
+
+
+
 ### 1.4 El concepto de interrupciones.
 
 
