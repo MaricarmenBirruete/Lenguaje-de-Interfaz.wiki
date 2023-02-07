@@ -50,7 +50,12 @@ Sirven para guardar valores reales cuya función es determinar cuándo una instr
 
 
 ### 1.3 La memoria principal (RAM).
+## ¿Qué es la memoria RAM?
+La memoria RAM es la memoria principal de un dispositivo, esa donde se almacenan de forma temporal los datos de los programas que estás utilizando en este momento. Sus siglas significan Random Access Memory, lo que traducido al español sería Memoria de Acceso Aleatorio, y es un tipo de memoria que te puedes encontrar en cualquier dispositivo, desde ordenadores de sobremesa hasta teléfonos móviles.
 
+La memoria RAM tiene dos características que la diferencian del resto de tipos de almacenamiento. Por una parte tiene una enorme velocidad, y por otra los datos sólo se almacenan de forma temporal. Esto quiere decir que cada vez que reinicies o apagues tu ordenador, lo normal es que los datos que haya almacenados en la RAM se pierdan.
+
+![](https://st1.uvnimg.com/dims4/default/cf373c7/2147483647/thumbnail/1240x698/quality/75/?url=https%3A%2F%2Fuvn-brightspot.s3.amazonaws.com%2Fassets%2Fvixes%2Fbtg%2Ftech.batanga.com%2Ffiles%2FPorque-es-importante-la-memoria-RAM-2.jpg)
 
 ### 1.4 El concepto de interrupciones.
 
