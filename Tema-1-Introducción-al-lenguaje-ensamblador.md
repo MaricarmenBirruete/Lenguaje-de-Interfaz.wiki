@@ -85,6 +85,8 @@ Las llamadas a sistemas (system calls) son un mecanismo por el cual un programa 
 * execve(): para ejecutar un programa en el sistema.
 
 ### 1.6 Modos de direccionamiento.
+Se les llama modos de direccionamiento a las distintas formas de combinar los operandos según el acceso que se hace a memoria.
+
 
 ### 1.7 Proceso de ensamblado y ligado.
 
