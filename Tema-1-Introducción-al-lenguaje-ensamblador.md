@@ -71,6 +71,7 @@ Pueden trabajar a velocidades entre 400 y 800MHz.
 **DDR3 SDRAM:** Es una progresión de las DDR, son las de tercera generación, lógicamente con mayor velocidad de transferencia de los datos que las otras DDR, pero también un menor consumo de energía.
 Su velocidad puede llegar a ser 2 veces mayor que la DDR2.
 La mejor de todas es la DDR3-2000 que puede transferir 2.000.000 de datos por segundo.
+
 ![](https://www.areatecnologia.com/images/memoria-ddr3.jpg)
 
 
