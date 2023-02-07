@@ -22,6 +22,31 @@ En cuanto a los tiempos de ejecución, el lenguaje ensamblador es un poco más l
 * **Pantalla:** Muestra la información de la computadora.
 * **Teclado y Mouse:** Son los dispositivos de entrada principal para interactuar con la computadora. 
 
+## Tipos de registros
+Los registros del procesador se dividen o clasifican atendiendo al propósito que sirven o a las instrucciones que les ordenan.
+
+## Registros de datos
+Guardan valores de datos numéricos, como son los caracteres o pequeñas órdenes. Los procesadores antiguos tenían un registro especial de datos: el acumulador, el cual era usado para operaciones determinadas.
+
+## Registro de datos de memoria (MDR)
+Es al que hacíamos referencia antes, se trata de un registro que se encuentra en el procesador y que está conectado al bus de datos. Tiene poca capacidad y una velocidad alta por la que escribe o lee los datos del bus que van dirigidos a la memoria o al puerto E/S, es decir, un periférico.
+
+## Registros de direcciones
+Guardan direcciones que son usadas para acceder a la memoria principal o primaria, que solemos conocer como ROM o RAM. En este sentido, podemos ver procesadores con registros que se usan solo para guardar direcciones o valores numéricos.
+
+## Registros de propósito general (GPRs)
+Son registros que sirven para almacenar direcciones o datos generales. Se trata de una especie de registros mixtos que, como su propio indica, no tienen una función específica.
+
+## Registros de propósito específico (SPRs)
+En esta ocasión, estamos ante registros que guardan datos del estado del sistema, como puede ser el registro de estado o el instruction pointer. Pueden estar combinados con el PSW (Program Status Word).
+
+## Registros de estado
+Sirven para guardar valores reales cuya función es determinar cuándo una instrucción debe ejecutarse o no. También se le conoce como CCR (Condition Code Register). Dentro de este tipo de registros, encontramos el siguiente:
+
+## Registro de bandera o «FLAGS«.  Lo encontramos en los procesadores Intel con arquitectura X86. Estamos ante un registro con 16 bits de ancho. Pero, tiene 2 sucesores:
+EFLAGS, con 32 bits de ancho.
+RFLAGS, con 64 bits de ancho.
+
 
 
 
