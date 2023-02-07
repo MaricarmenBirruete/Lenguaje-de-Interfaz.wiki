@@ -43,7 +43,8 @@ En esta ocasión, estamos ante registros que guardan datos del estado del sistem
 ## Registros de estado
 Sirven para guardar valores reales cuya función es determinar cuándo una instrucción debe ejecutarse o no. También se le conoce como CCR (Condition Code Register). Dentro de este tipo de registros, encontramos el siguiente:
 
-## Registro de bandera o «FLAGS«.  Lo encontramos en los procesadores Intel con arquitectura X86. Estamos ante un registro con 16 bits de ancho. Pero, tiene 2 sucesores:
+## Registro de bandera o «FLAGS«.  
+Lo encontramos en los procesadores Intel con arquitectura X86. Estamos ante un registro con 16 bits de ancho. Pero, tiene 2 sucesores:
 EFLAGS, con 32 bits de ancho.
 RFLAGS, con 64 bits de ancho.
 
