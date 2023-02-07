@@ -45,9 +45,6 @@ Sirven para guardar valores reales cuya función es determinar cuándo una instr
 * EFLAGS, con 32 bits de ancho.
 * RFLAGS, con 64 bits de ancho.
 
-
-
-
 ### 1.3 La memoria principal (RAM).
 ## ¿Qué es la memoria RAM?
 La memoria RAM es la memoria principal de un dispositivo, esa donde se almacenan de forma temporal los datos de los programas que estás utilizando en este momento. Sus siglas significan Random Access Memory, lo que traducido al español sería Memoria de Acceso Aleatorio, y es un tipo de memoria que te puedes encontrar en cualquier dispositivo, desde ordenadores de sobremesa hasta teléfonos móviles.
@@ -75,9 +72,17 @@ La mejor de todas es la DDR3-2000 que puede transferir 2.000.000 de datos por se
 
 
 ### 1.4 El concepto de interrupciones.
-
+Una interrupción es una instrucción que detiene la ejecución de un programa para darle tiempo de procesador a otro proceso más importante. El utilizar una interrupción en ensamblador permite al procesador llevar a cabo funciones especiales predefinidas por ensamblador llamadas servicios, las cuales permiten entre otras cosas el desplegar información. Las interrupciones se separan en dos tipos, que son de DOS (dependientes del sistema operativo) y de BIOS (dependientes del hardware).
 
 ### 1.5 Llamadas a servicios del sistema.
+Las llamadas a sistemas (system calls) son un mecanismo por el cual un programa solicita servicios al sistema operativo, permitiendo al programa interactuar con los recursos del sistema y el hardware. Estas llamadas se realizan a través de una interrupción especial y son el medio más común para que los programas obtengan acceso a servicios y funciones del sistema operativo.
+
+**Algunos ejemplos de llamadas al sistema son:**
+* open(): para abrir un archivo.
+* read(): para leer datos de un archivo.
+* write(): para escribir datos en un archivo.
+* fork(): para crear un proceso hijo.
+* execve(): para ejecutar un programa en el sistema.
 
 ### 1.6 Modos de direccionamiento.
 
