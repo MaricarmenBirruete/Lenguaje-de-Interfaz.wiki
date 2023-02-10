@@ -67,11 +67,14 @@ La memoria RAM tiene dos características que la diferencian del resto de tipos 
 **SRAM (Static Random Access Memory):** Se instalan sin necesidad de inclinarnos con respecto a la placa base. 
 Se caracterizan por que el módulo tiene dos muescas.
 El número total de contactos es de 168. Pueden ofrecer una velocidad entre 66 y 133MHZ.
+
 ![](https://www.areatecnologia.com/images/sdram.gif)
+
 **DDR2 SDRAM:** Tiene 240 pines.
 Los zócalos no son compatibles con la DDR RAM. La muesca está situada dos milímetros hacia la izquierda con respecto a la DDR RAM.
 Se comercializan pares de módulos de 2Gb (2x2GB).
 Pueden trabajar a velocidades entre 400 y 800MHz.
+
 ![](https://www.areatecnologia.com/images/ddr2-ram.gif)
 
 **DDR3 SDRAM:** Es una progresión de las DDR, son las de tercera generación, lógicamente con mayor velocidad de transferencia de los datos que las otras DDR, pero también un menor consumo de energía.
