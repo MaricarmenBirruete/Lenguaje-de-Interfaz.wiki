@@ -2,30 +2,38 @@
 ### 1.1 Importancia de la programación en lenguaje ensamblador.
 
 ## ¿Qué es el lenguaje ensamblador?
-El lenguaje ensamblador expresa las instrucciones de una forma más natural al hombre a la vez que muy cercana al microcontrolador, ya que cada una de esas instrucciones se corresponde con otra en código máquina.
+
+El lenguaje ensamblador expresa las instrucciones de una forma más natural al hombre a la vez que muy cerca al microcontrolador, ya que cada una de esas instrucciones se corresponden con otro código de máquina.
 
 ![](https://i0.wp.com/www.quobit.mx/wp-content/uploads/2021/09/E85C7A65-F4E8-4D14-81A2-E0554B6524C0-scaled.jpeg?fit=1024%2C640&ssl=1)
 
 **¿Cómo funciona el lenguaje ensamblador?**
-El lenguaje ensamblador está en un nivel intermedio entre estos dos tipos de lenguaje. Usa código mnemotécnico para formular instrucciones básicas que son interpretadas por los computadores, procesadores, controladores y cualquier circuito integrado que sea programable.
-En cuanto a los tiempos de ejecución, el lenguaje ensamblador es un poco más lento que el lenguaje máquina, ya que cada instrucción necesita ser traducida para que el procesador la entienda y lleve a cabo lo que se le indica.
+
+El lenguaje ensamblador está en un nivel intermedio entre estos dos tipos de lenguaje. Usa código mnemotécnico para formular instrucciones básicas que son interpretadas por los computadores, procesadores, controladores y cualquier circuito integrado que sea programable. En cuanto a los tiempos de ejecución, el lenguaje ensamblador es un poco más lento que el lenguaje máquina, ya que cada instrucción necesita ser traducida para que el procesador la entienda y lleve a cabo lo que se le indica.
 
 ### 1.2 El procesador y sus registros internos.
 **Componentes principales de una computadora**
-* **Unidad Central de Procesamiento(CPU):** Es el cerebro de la computadora y se encarga de realizae cñalculos y ejecutar programas.
-* **Tarjeta Madre:** Es el componente principal que conecta todos los componentes de la computadora y permite su comunicación.
-* **Mamoria RAM:** Almacena los datos y programas que se están utilizando en el momento.
-* **Disco Duro:** Almacena los archivos y programas permanentementes de la computadora.
-* **Tarjeta de Video:** Se encarga de general la señal de video para la pantalla.
-* **Fuente de Poder:** Proporciona energía a todos los componentes de la computadora.
-* **Pantalla:** Muestra la información de la computadora.
-* **Teclado y Mouse:** Son los dispositivos de entrada principal para interactuar con la computadora. 
+**Unidad Central de Procesamiento (CPU):** Es el cerebro de la computadora y se encarga de realizar cálculos y ejecutar programas.
+
+**Tarjeta Madre:** Es el componente principal que conecta todos los componentes de la computadora y permite su comunicación.
+
+**Memoria RAM:** Almacena los datos y programas que se están utilizando en el momento.
+
+**Disco Duro:** Almacena los archivos y programas permanentemente de la computadora.
+
+**Tarjeta de Video:** Se encarga de general la señal de video para la pantalla.
+
+**Fuente de Poder:** Proporciona energía a todos los componentes de la computadora.
+
+**Pantalla:** Muestra la información de la computadora.
+
+**Teclado y Mouse:** Son los dispositivos de entrada principal para interactuar con la computadora.
 
 **Tipos de registros**
-Los registros del procesador se dividen o clasifican atendiendo al propósito que sirven o a las instrucciones que les ordenan.
+Los registros del procesador se dividen o clasifican atendiendo al propósito que sirven o las instrucciones que les ordenan.
 
 **Registros de datos**
-Guardan valores de datos numéricos, como son los caracteres o pequeñas órdenes. Los procesadores antiguos tenían un registro especial de datos: el acumulador, el cual era usado para operaciones determinadas.
+Guardan valores de datos numéricos, como son los caracteres o pequeñas órdenes. Los procesadores antiguos tienen un registro especial de datos: el acumulador, el cual era usado para determinadas operaciones.
 
 **Registro de datos de memoria (MDR)**
 Es al que hacíamos referencia antes, se trata de un registro que se encuentra en el procesador y que está conectado al bus de datos. Tiene poca capacidad y una velocidad alta por la que escribe o lee los datos del bus que van dirigidos a la memoria o al puerto E/S, es decir, un periférico.
@@ -37,19 +45,20 @@ Guardan direcciones que son usadas para acceder a la memoria principal o primari
 Son registros que sirven para almacenar direcciones o datos generales. Se trata de una especie de registros mixtos que, como su propio indica, no tienen una función específica.
 
 **Registros de propósito específico (SPRs)**
-En esta ocasión, estamos ante registros que guardan datos del estado del sistema, como puede ser el registro de estado o el instruction pointer. Pueden estar combinados con el PSW (Program Status Word).
+En esta ocasión, estamos ante registros que guardan datos del estado del sistema, como puede ser el registro de estado o el puntero de instrucción. Pueden estar combinados con el PSW (Program Status Word).
 
 **Registros de estado**
-Sirven para guardar valores reales cuya función es determinar cuándo una instrucción debe ejecutarse o no. También se le conoce como CCR (Condition Code Register). Dentro de este tipo de registros, encontramos el siguiente:
+Sirven para guardar valores reales cuya función es determinar cuándo una instrucción debe ejecutarse o no. También se le conoce como CCR (Registro de Códigos de Condición). Dentro de este tipo de registros, encontramos el siguiente:
 * Registro de bandera o «FLAGS«. Lo encontramos en los procesadores Intel con arquitectura X86. Estamos ante un registro con 16 bits de ancho. Pero, tiene 2 sucesores:
 * EFLAGS, con 32 bits de ancho.
 * RFLAGS, con 64 bits de ancho.
 
 ### 1.3 La memoria principal (RAM).
 **¿Qué es la memoria RAM?**
-La memoria RAM es la memoria principal de un dispositivo, esa donde se almacenan de forma temporal los datos de los programas que estás utilizando en este momento. Sus siglas significan Random Access Memory, lo que traducido al español sería Memoria de Acceso Aleatorio, y es un tipo de memoria que te puedes encontrar en cualquier dispositivo, desde ordenadores de sobremesa hasta teléfonos móviles.
+La memoria RAM es la memoria principal de un dispositivo, esa donde se almacenan de forma temporal los datos de los programas que estás utilizando en este momento. Sus siglas significan Random Access Memory, lo que se convertiría al español sería Memoria de Acceso Aleatorio, y es un tipo de memoria que te puedes encontrar en cualquier dispositivo, desde ordenadores de sobremesa hasta teléfonos móviles.
 
-La memoria RAM tiene dos características que la diferencian del resto de tipos de almacenamiento. Por una parte tiene una enorme velocidad, y por otra los datos sólo se almacenan de forma temporal. Esto quiere decir que cada vez que reinicies o apagues tu ordenador, lo normal es que los datos que haya almacenados en la RAM se pierdan.
+La memoria RAM tiene dos características que la diferencian del resto de tipos de almacenamiento. Por una parte, tiene una enorme velocidad, y por otra los datos sólo se almacenan de forma temporal. Esto quiere decir que cada vez que reinicia o apaga su ordenador, lo normal es que los datos que haya almacenados en la RAM se pierdan.
+
 
 ![](https://st1.uvnimg.com/dims4/default/cf373c7/2147483647/thumbnail/1240x698/quality/75/?url=https%3A%2F%2Fuvn-brightspot.s3.amazonaws.com%2Fassets%2Fvixes%2Fbtg%2Ftech.batanga.com%2Ffiles%2FPorque-es-importante-la-memoria-RAM-2.jpg)
 
@@ -72,7 +81,7 @@ La mejor de todas es la DDR3-2000 que puede transferir 2.000.000 de datos por se
 
 
 ### 1.4 El concepto de interrupciones.
-Una interrupción es una instrucción que detiene la ejecución de un programa para darle tiempo de procesador a otro proceso más importante. El utilizar una interrupción en ensamblador permite al procesador llevar a cabo funciones especiales predefinidas por ensamblador llamadas servicios, las cuales permiten entre otras cosas el desplegar información. Las interrupciones se separan en dos tipos, que son de DOS (dependientes del sistema operativo) y de BIOS (dependientes del hardware).
+Una interrupción es una instrucción que detiene la ejecución de un programa para darle tiempo de procesador a otro proceso más importante. El utilizar una interrupción en ensamblador permite al procesador llevar a cabo funciones especiales predefinidas por ensamblar llamadas de servicios, las cuales permiten entre otras cosas el desplegar información. Las interrupciones se separan en dos tipos, que son de DOS (dependientes del sistema operativo) y de BIOS (dependientes del hardware).
 
 ### 1.5 Llamadas a servicios del sistema.
 Las llamadas a sistemas (system calls) son un mecanismo por el cual un programa solicita servicios al sistema operativo, permitiendo al programa interactuar con los recursos del sistema y el hardware. Estas llamadas se realizan a través de una interrupción especial y son el medio más común para que los programas obtengan acceso a servicios y funciones del sistema operativo.
