@@ -6,12 +6,12 @@ El lenguaje ensamblador expresa las instrucciones de una forma más natural al h
 
 ![](https://i0.wp.com/www.quobit.mx/wp-content/uploads/2021/09/E85C7A65-F4E8-4D14-81A2-E0554B6524C0-scaled.jpeg?fit=1024%2C640&ssl=1)
 
-## ¿Cómo funciona el lenguaje ensamblador?
+** ¿Cómo funciona el lenguaje ensamblador? **
 El lenguaje ensamblador está en un nivel intermedio entre estos dos tipos de lenguaje. Usa código mnemotécnico para formular instrucciones básicas que son interpretadas por los computadores, procesadores, controladores y cualquier circuito integrado que sea programable.
 En cuanto a los tiempos de ejecución, el lenguaje ensamblador es un poco más lento que el lenguaje máquina, ya que cada instrucción necesita ser traducida para que el procesador la entienda y lleve a cabo lo que se le indica.
 
 ### 1.2 El procesador y sus registros internos.
-## Componentes principales de una computadora
+** Componentes principales de una computadora **
 * **Unidad Central de Procesamiento(CPU):** Es el cerebro de la computadora y se encarga de realizae cñalculos y ejecutar programas.
 * **Tarjeta Madre:** Es el componente principal que conecta todos los componentes de la computadora y permite su comunicación.
 * **Mamoria RAM:** Almacena los datos y programas que se están utilizando en el momento.
@@ -21,32 +21,32 @@ En cuanto a los tiempos de ejecución, el lenguaje ensamblador es un poco más l
 * **Pantalla:** Muestra la información de la computadora.
 * **Teclado y Mouse:** Son los dispositivos de entrada principal para interactuar con la computadora. 
 
-## Tipos de registros
+**Tipos de registros**
 Los registros del procesador se dividen o clasifican atendiendo al propósito que sirven o a las instrucciones que les ordenan.
 
-## Registros de datos
+**Registros de datos**
 Guardan valores de datos numéricos, como son los caracteres o pequeñas órdenes. Los procesadores antiguos tenían un registro especial de datos: el acumulador, el cual era usado para operaciones determinadas.
 
-## Registro de datos de memoria (MDR)
+**Registro de datos de memoria (MDR)**
 Es al que hacíamos referencia antes, se trata de un registro que se encuentra en el procesador y que está conectado al bus de datos. Tiene poca capacidad y una velocidad alta por la que escribe o lee los datos del bus que van dirigidos a la memoria o al puerto E/S, es decir, un periférico.
 
-## Registros de direcciones
+**Registros de direcciones**
 Guardan direcciones que son usadas para acceder a la memoria principal o primaria, que solemos conocer como ROM o RAM. En este sentido, podemos ver procesadores con registros que se usan solo para guardar direcciones o valores numéricos.
 
-## Registros de propósito general (GPRs)
+**Registros de propósito general (GPRs)**
 Son registros que sirven para almacenar direcciones o datos generales. Se trata de una especie de registros mixtos que, como su propio indica, no tienen una función específica.
 
-## Registros de propósito específico (SPRs)
+**Registros de propósito específico (SPRs)**
 En esta ocasión, estamos ante registros que guardan datos del estado del sistema, como puede ser el registro de estado o el instruction pointer. Pueden estar combinados con el PSW (Program Status Word).
 
-## Registros de estado
+**Registros de estado**
 Sirven para guardar valores reales cuya función es determinar cuándo una instrucción debe ejecutarse o no. También se le conoce como CCR (Condition Code Register). Dentro de este tipo de registros, encontramos el siguiente:
 * Registro de bandera o «FLAGS«. Lo encontramos en los procesadores Intel con arquitectura X86. Estamos ante un registro con 16 bits de ancho. Pero, tiene 2 sucesores:
 * EFLAGS, con 32 bits de ancho.
 * RFLAGS, con 64 bits de ancho.
 
 ### 1.3 La memoria principal (RAM).
-## ¿Qué es la memoria RAM?
+**¿Qué es la memoria RAM?**
 La memoria RAM es la memoria principal de un dispositivo, esa donde se almacenan de forma temporal los datos de los programas que estás utilizando en este momento. Sus siglas significan Random Access Memory, lo que traducido al español sería Memoria de Acceso Aleatorio, y es un tipo de memoria que te puedes encontrar en cualquier dispositivo, desde ordenadores de sobremesa hasta teléfonos móviles.
 
 La memoria RAM tiene dos características que la diferencian del resto de tipos de almacenamiento. Por una parte tiene una enorme velocidad, y por otra los datos sólo se almacenan de forma temporal. Esto quiere decir que cada vez que reinicies o apagues tu ordenador, lo normal es que los datos que haya almacenados en la RAM se pierdan.
@@ -107,11 +107,11 @@ El proceso de ensamblado es el mismo sin importar el ensamblador que se está ut
 
 ![](https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/img6.jpg)
 
-**Ensamblado: ** En esta etapa, el código fuente escrito en lenguaje ensamblado es traducido a código objeto, que es un archivo binario compuesto de instrucciones y direcciones en formato de baja representación.
-**Ligado (Linker): ** En esta etapa, el código objeto generado en la etapa de ensamblado se combina con otros archivos objeto y bibliotecas para crear un programa ejecutable completo. El ligador resuelve las referencias externas, como las llamadas a funciones de biblioteca, y las reemplaza con los valores correctos. También agrupa los archivos objeto en secciones y asigna direcciones a cada una para crear un archivo ejecutable completo.
+**Ensamblado:** En esta etapa, el código fuente escrito en lenguaje ensamblado es traducido a código objeto, que es un archivo binario compuesto de instrucciones y direcciones en formato de baja representación.
+**Ligado (Linker):** En esta etapa, el código objeto generado en la etapa de ensamblado se combina con otros archivos objeto y bibliotecas para crear un programa ejecutable completo. El ligador resuelve las referencias externas, como las llamadas a funciones de biblioteca, y las reemplaza con los valores correctos. También agrupa los archivos objeto en secciones y asigna direcciones a cada una para crear un archivo ejecutable completo.
 
 **ENSAMBLADO**
-**1. Ensamblado de bajo nivel: ** Este tipo de ensamblado trabaja directamente con el código máquina y es más rapido y eficiente en términos de recursos que los ensambladores de alto nivel. 
+**1. Ensamblado de bajo nivel:**  Este tipo de ensamblado trabaja directamente con el código máquina y es más rapido y eficiente en términos de recursos que los ensambladores de alto nivel. 
 **2. Ensamblado de nivel medio: ** Este tipo de ensamblador permite al programador escribir código en una sintaxis más fácil de leer y entender, sin embargo, los programas generados por el ensamblador de nivel medio aún deben ser traduciodos a una representación binaria antes de ser ejecutados por la CPU.
 **3. Ensamblador de alto nivel: ** Este tipo de ensamblador proporciona una sintaxis más fácil de leer y escribir que los ensambladores de bajo nivel, lo que loshace más accesibles para programadores que no tienen un conocimiento profundo de la arquitectura de la computadora. Sin embargo, estos ensamblados suelen ser más lentos y requieren más recursos que los ensambladores de bajo nivel.
 
