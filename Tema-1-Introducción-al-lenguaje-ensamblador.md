@@ -103,6 +103,10 @@ Existen varios modos de direccionamiento en un procesador, cada uno de ellos tie
 
 
 ### 1.7 Proceso de ensamblado y ligado.
+El proceso de ensamblado es el mismo sin importar el ensamblador que se está utilizando, aunque para las explicaciones se utilizara la sintaxis del ensamblador Turbo Assembler el cual fue desarrollado por Borland y el enlazador Turbo Linker.
+
+![](https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/img6.jpg)
+
 
 ### 1.8 Desplegado de mensajes en el monitor.
 
