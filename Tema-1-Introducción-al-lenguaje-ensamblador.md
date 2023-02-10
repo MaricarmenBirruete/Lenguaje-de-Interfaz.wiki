@@ -112,16 +112,18 @@ El proceso de ensamblado es el mismo sin importar el ensamblador que se está ut
 **Ligado (Linker):** En esta etapa, el código objeto generado en la etapa de ensamblado se combina con otros archivos objeto y bibliotecas para crear un programa ejecutable completo. El ligador resuelve las referencias externas, como las llamadas a funciones de biblioteca, y las reemplaza con los valores correctos. También agrupa los archivos objeto en secciones y asigna direcciones a cada una para crear un archivo ejecutable completo.
 
 **ENSAMBLADO**
+
 **1. Ensamblado de bajo nivel:**  Este tipo de ensamblado trabaja directamente con el código máquina y es más rapido y eficiente en términos de recursos que los ensambladores de alto nivel. 
+
 **2. Ensamblado de nivel medio:**  Este tipo de ensamblador permite al programador escribir código en una sintaxis más fácil de leer y entender, sin embargo, los programas generados por el ensamblador de nivel medio aún deben ser traduciodos a una representación binaria antes de ser ejecutados por la CPU.
 
 **3. Ensamblador de alto nivel:** Este tipo de ensamblador proporciona una sintaxis más fácil de leer y escribir que los ensambladores de bajo nivel, lo que loshace más accesibles para programadores que no tienen un conocimiento profundo de la arquitectura de la computadora. Sin embargo, estos ensamblados suelen ser más lentos y requieren más recursos que los ensambladores de bajo nivel.
 
 **LIGADO (Linker)**
 
-***Ligadores estáticos:** Son aquellos que crean un archivo ejecutable independiente que contiene todas las secciones necesarias y los recursos necesarios para su ejecución. Este archivo ejecutable puede ser ejecutado en cualquier sistema que cumpla con los requisitos necesarios, sin la necesidad de ningún otro archivo o biblioteca.
+**Ligadores estáticos:** Son aquellos que crean un archivo ejecutable independiente que contiene todas las secciones necesarias y los recursos necesarios para su ejecución. Este archivo ejecutable puede ser ejecutado en cualquier sistema que cumpla con los requisitos necesarios, sin la necesidad de ningún otro archivo o biblioteca.
 
-***Ligadores dinámicos:** son aquellos que crean un archivo ejecutable que depende de bibliotecas externas para su ejecución. El archivo ejecutable contiene las direcciones de las bibliotecas requeridas, pero no las incluye directamente. 
+**Ligadores dinámicos:** son aquellos que crean un archivo ejecutable que depende de bibliotecas externas para su ejecución. El archivo ejecutable contiene las direcciones de las bibliotecas requeridas, pero no las incluye directamente. 
 
 
 ![ensamblador](https://user-images.githubusercontent.com/111895496/217975140-4cea0ccf-0f07-4569-8320-6343599d5965.png)
