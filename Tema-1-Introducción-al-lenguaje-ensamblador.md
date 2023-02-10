@@ -89,17 +89,17 @@ Se les llama modos de direccionamiento a las distintas formas de combinar los op
 
 Existen varios modos de direccionamiento en un procesador, cada uno de ellos tiene caracteristicas distintas y es usado en diferentes situaciones.
 
-El direccionamiento inmediato: Es un modo de direccionamiento en el que el valor que se utiliza como operando esta directamente incluido en la instrucció.
+**El direccionamiento inmediato:** Es un modo de direccionamiento en el que el valor que se utiliza como operando esta directamente incluido en la instrucció.
 
-Direccionamiento Absoluto:Este modo utiliza una dirección fija en la memoria para acceder a un dato.
+**Direccionamiento Absoluto:** Este modo utiliza una dirección fija en la memoria para acceder a un dato.
 
-Direccionamiento Indirecto: Este modo permite acceder a un dato a través de una dirección que se encuentra en otra ubicación en la memoria.
+**Direccionamiento Indirecto:** Este modo permite acceder a un dato a través de una dirección que se encuentra en otra ubicación en la memoria.
 
-Direccionamiento Relativo: Este modo utiliza una dirección relativa a la posición actual del programa para acceder a un dato en la memoria.
+**Direccionamiento Relativo:** Este modo utiliza una dirección relativa a la posición actual del programa para acceder a un dato en la memoria.
 
-Direccionamiento de Desplazamiento: Es un tipo de direccionamiento que utiliza una dirección base y un desplazamiento o offset para calcular la dirección final de una operación.
+**Direccionamiento de Desplazamiento:** Es un tipo de direccionamiento que utiliza una dirección base y un desplazamiento o offset para calcular la dirección final de una operación.
 
-Direccionamiento por Indexación: Este modo permite acceder a una dirección en la memoria a través de una dirección que se encuentra en un registro específico y un desplazamiento adicional que es especificado por un índice.
+**Direccionamiento por Indexación:** Este modo permite acceder a una dirección en la memoria a través de una dirección que se encuentra en un registro específico y un desplazamiento adicional que es especificado por un índice.
 
 
 ### 1.7 Proceso de ensamblado y ligado.
