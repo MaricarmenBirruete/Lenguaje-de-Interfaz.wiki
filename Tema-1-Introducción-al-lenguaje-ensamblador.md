@@ -11,7 +11,7 @@ El lenguaje ensamblador está en un nivel intermedio entre estos dos tipos de le
 En cuanto a los tiempos de ejecución, el lenguaje ensamblador es un poco más lento que el lenguaje máquina, ya que cada instrucción necesita ser traducida para que el procesador la entienda y lleve a cabo lo que se le indica.
 
 ### 1.2 El procesador y sus registros internos.
-**Componentes principales de una computadora **
+**Componentes principales de una computadora**
 * **Unidad Central de Procesamiento(CPU):** Es el cerebro de la computadora y se encarga de realizae cñalculos y ejecutar programas.
 * **Tarjeta Madre:** Es el componente principal que conecta todos los componentes de la computadora y permite su comunicación.
 * **Mamoria RAM:** Almacena los datos y programas que se están utilizando en el momento.
