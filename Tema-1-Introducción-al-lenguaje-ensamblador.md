@@ -13,6 +13,7 @@ El lenguaje ensamblador está en un nivel intermedio entre estos dos tipos de le
 
 ### 1.2 El procesador y sus registros internos.
 **Componentes principales de una computadora**
+
 **Unidad Central de Procesamiento (CPU):** Es el cerebro de la computadora y se encarga de realizar cálculos y ejecutar programas.
 
 **Tarjeta Madre:** Es el componente principal que conecta todos los componentes de la computadora y permite su comunicación.
