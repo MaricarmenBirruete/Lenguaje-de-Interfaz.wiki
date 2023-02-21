@@ -74,9 +74,50 @@ loopnz: Ciclo loopnz que transferirá el control a la línea de la etiqueta cicl
 
 ## **2.3 Captura básica de cadenas**
 
+Dentro del lenguaje ensamblador no existe el tipo de dato cadena (string en otros lenguajes), por lo que para utilizarla es necesario tratar a las cadenas como un conjunto de caracteres reservados bajo el nombre de una sola variable.
+
+El lenguaje ensamblador cuenta con instrucciones que por su naturaleza sirven para el manejo de cadenas, estas son:
+
+**MOVSB:**
+
+Mueve un byte desde una localidad de memoria hasta otra.
+
+**MOVSW:**
+
+Mueve una palabra desde una localidad de memoria hasta otra.
+
+**LODSB:**
+
+Carga en la parte baja del registro acumulador (AL) el valor de la localidad de memoria determinada por DS:SI.
+
+**LODSW:**
+
+Carga en el registro acumulador (AX) el valor de la localidad de memoria determinada por DS:SI.
+
+Ejemplo:
+
+![](https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/captura.png)
 
 ## **2.4 Comparación y prueba**
 
+La comparación y prueba son instrucciones especiales con las que cuenta el microprocesador, estas son CMP y TEST respectivamente.
+
+**Comparación (CMP):**
+
+Esta instrucción compara los dos valores que se le den como parámetros y modifica las banderas de signo (SF), de cero (ZF) y de acarreo (CF) según sea necesario.
+
+Ejemplo:
+
+CMP ah,10h: Compara el valor almacenado en el registro ah con el valor 10 hexadecimal.
+
+**Prueba (TEST):**
+
+Verifica que los valores que se le introduzcan como parámetros sean iguales relizando la operación lógica AND, no almacena ningún resultado pero modifica banderas según sea necesario.
+
+Ejemplo:
+TEST al, 1: Verifica que el valor almacenado en al sea 1.
+
+![](https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/958ca-captura.png?w=660&zoom=2)
 
 ## **2.5 Saltos**
 
