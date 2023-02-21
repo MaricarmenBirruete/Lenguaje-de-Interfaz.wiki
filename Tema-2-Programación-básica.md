@@ -1,6 +1,6 @@
 ### **Tema 2 Programación básica**
 
-**## 2.1 Ensamblador (y ligador) a utilizar**
+## **2.1 Ensamblador (y ligador) a utilizar**
 
 
 **## 2.2 Ciclos numéricos**
