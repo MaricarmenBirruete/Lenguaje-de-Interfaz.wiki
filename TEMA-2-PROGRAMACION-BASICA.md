@@ -69,6 +69,9 @@ ciclo: Etiqueta que se utilizará como referencia para el ciclo loopnz.
 int 21h: Instrucción contenida dentro del ciclo.
 loopnz: Ciclo loopnz que transferirá el control a la línea de la etiqueta ciclo en caso de que CX no sea cero y ZF sea igual a cero.
 
+![](https://i.ytimg.com/vi/yPwnf_TvCHk/maxresdefault.jpg)
+
+
 ## **2.3 Captura básica de cadenas**
 
 
