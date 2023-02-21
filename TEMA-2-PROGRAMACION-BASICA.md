@@ -1,5 +1,3 @@
-### **TEMA 2 PROGRAMACION BASICA**
-
 ## **2.1 Ensamblador (y ligador) a utilizar**
 
 
