@@ -193,15 +193,109 @@ JG Salto: Instrucción que indica que el flujo del programa continuara desde la 
 
 ## **2.6 Ciclos condicionales**
 
+Los ciclos condicionales también se pueden implementar en lenguaje ensamblador mediante el uso de las instrucciones de salto condicional. Estas instrucciones permiten saltar a una dirección específica en el programa dependiendo de una condición que se evalúa en tiempo de ejecución.
+
+La estructura básica de un ciclo "while" en lenguaje ensamblador es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222527824-5a9968b5-c24c-4073-9cec-5400a5d85804.png)
+
+En este caso, la etiqueta "while" se refiere al inicio del ciclo. El conjunto de instrucciones que se encuentran debajo de la etiqueta se ejecutarán mientras la condición sea verdadera. La instrucción "cmp" compara el valor de "ax" con 5 y la instrucción "jle" salta a la etiqueta "while" si "ax" es menor o igual a 5.
+
+El ciclo "for" en lenguaje ensamblador se puede implementar utilizando una estructura similar, pero con la ayuda de un contador. Por ejemplo:
+
+![image](https://user-images.githubusercontent.com/111895496/222527938-dc9886c1-3509-4a39-982f-677647c51ab9.png)
+
+En este caso, la instrucción "mov" inicializa el contador "cx" en 5. El conjunto de instrucciones que se encuentran debajo de la etiqueta "for" se ejecutarán mientras el contador sea diferente de cero. La instrucción "loop" decrementa el contador y salta a la etiqueta "for" si el contador no es cero.
 
 ## **2.7 Incremento y decremento**
 
+En lenguaje ensamblador, el incremento y el decremento se realizan utilizando las instrucciones "inc" y "dec", respectivamente. Estas instrucciones modifican el valor de un registro o de una posición de memoria en una unidad.
+
+La instrucción "inc" se utiliza para incrementar el valor de un registro o de una posición de memoria en una unidad.
+
+Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222528438-7bbeaa4b-9ebb-442f-b69d-753b411c4f77.png)
+
+Por ejemplo, para incrementar el valor del registro "ax", se puede utilizar la siguiente instrucción:
+
+![image](https://user-images.githubusercontent.com/111895496/222528559-61fb947c-5ddf-4736-8ed4-7623baa2b3c1.png)
+
+La instrucción "dec", por otro lado, se utiliza para decrementar el valor de un registro o de una posición de memoria en una unidad.
+
+![image](https://user-images.githubusercontent.com/111895496/222528691-aaa171d2-66a7-4b77-a804-af1591c763e7.png)
+
+Para decrementar el valor de una posición de memoria, se debe especificar la dirección de memoria entre corchetes:
+
+![image](https://user-images.githubusercontent.com/111895496/222528806-fcaa4f22-b7b1-47a9-936a-cc95a04d441b.png)
+
+En este caso, la instrucción decrementará el valor de la posición de memoria apuntada por el registro "si".
 
 ## **2.8 Captura de cadenas con formato**
 
+En lenguaje ensamblador, la captura de cadenas con formato se realiza mediante la función "scanf". Esta función permite leer una cadena de caracteres desde la entrada estándar y almacenarla en una variable en formato ASCII.
+
+La sintaxis de la función "scanf" es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222529297-9c1a8232-0e01-40f8-afd8-097c4ccee630.png)
+
+En esta sintaxis, "formato" es una cadena de caracteres que especifica el tipo de datos que se espera leer y "direccion_variable" es la dirección de memoria de la variable en la que se almacenará el valor leído. El formato utilizado en "scanf" es similar al utilizado en el lenguaje de programación C.
+
 ## **2.9 Instrucciones aritméticas**
 
+El lenguaje ensamblador cuenta con un conjunto de instrucciones aritméticas que permiten realizar operaciones matemáticas como suma, resta, multiplicación y división. Estas instrucciones operan directamente sobre los registros de la CPU o sobre las posiciones de memoria especificadas.
+
+Suma: la instrucción "add" se utiliza para sumar dos valores. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222530366-ffdc1639-2d27-4c1b-9d6d-8248e71ed6c4.png)
+
+Por ejemplo, para sumar el valor del registro "ax" y el valor del registro "bx" y almacenar el resultado en "ax", se puede utilizar la siguiente instrucción:
+
+![image](https://user-images.githubusercontent.com/111895496/222530603-b70be5b7-c64d-4028-9e22-20d1e6e7aa2e.png)
+
+Resta: la instrucción "sub" se utiliza para restar dos valores. Su sintaxis es similar a la de "add":
+
+![image](https://user-images.githubusercontent.com/111895496/222530428-2f242bbc-affe-4079-b120-4e585cbb7657.png)
+
+Multiplicación: la instrucción "mul" se utiliza para multiplicar dos valores sin signo. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222530502-627c4785-c806-42ba-b030-c4da1bd9c6fc.png)
+
+La instrucción "mul" multiplica el valor del registro "ax" por el valor especificado en "origen" y almacena el resultado en los registros "dx" y "ax".
+
+División: la instrucción "div" se utiliza para dividir dos valores sin signo. Su sintaxis es similar a la de "mul":
+
+![image](https://user-images.githubusercontent.com/111895496/222530823-a7fdfbe4-a50f-4850-89e7-670625e62d42.png)
+
+La instrucción "div" divide el valor de los registros "dx" y "ax" por el valor especificado en "origen" y almacena el resultado en "ax" y el residuo en "dx". Por ejemplo, para dividir el valor de "ax" entre el valor de la posición de memoria apuntada por "bx" y almacenar el cociente en "ax" y el residuo en "dx", se puede utilizar la siguiente instrucción:
+
+![image](https://user-images.githubusercontent.com/111895496/222530925-95a533e5-6220-477d-be1b-1ceaf731610a.png)
+
+Al igual que en el caso de "mul", se utiliza la palabra clave "byte ptr" para indicar que se leerá un byte de la posición de memoria apuntada por "bx".
+
 ## **2.10 Manipulación de la pila**
+
+La pila es una estructura de datos utilizada por la CPU para almacenar temporalmente valores y direcciones de retorno durante la ejecución de un programa. En lenguaje ensamblador, la manipulación de la pila se realiza mediante un conjunto de instrucciones específicas que permiten añadir o retirar elementos de la misma.
+
+**Push:** la instrucción "push" se utiliza para añadir un valor o una dirección de retorno a la pila. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222531799-b5c96d22-e82c-4c08-afb0-527b45e08dcd.png)
+
+**Pop:** la instrucción "pop" se utiliza para retirar un valor de la pila y almacenarlo en un registro o en una posición de memoria. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222531912-4eb5e8f7-c47a-449f-be15-beb9df5ef3d0.png)
+
+Espacio de pila: la instrucción "sub" se utiliza para reservar un espacio en la pila. Su sintaxis es similar a la de "add":
+
+![image](https://user-images.githubusercontent.com/111895496/222532100-ef59e7ed-00c8-4ada-a3ec-1309a64fca23.png)
+
+Por ejemplo, para reservar un espacio de 16 bytes en la pila, se puede utilizar la siguiente instrucción:
+
+![image](https://user-images.githubusercontent.com/111895496/222532174-652e4c10-8cf6-4ba2-9709-40849e89a6de.png)
+
+Restaurar el espacio de la pila: la instrucción "add" se utiliza para restaurar el espacio de la pila. Su sintaxis es similar a la de "sub":
+
+![image](https://user-images.githubusercontent.com/111895496/222532315-64b1dd2b-a803-4694-a4ac-a344a95feb65.png)
 
 
 ## **2.11 Obtención de cadena con representación decimal**
