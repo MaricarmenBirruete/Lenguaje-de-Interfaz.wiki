@@ -297,12 +297,81 @@ Restaurar el espacio de la pila: la instrucción "add" se utiliza para restaurar
 
 ![image](https://user-images.githubusercontent.com/111895496/222532315-64b1dd2b-a803-4694-a4ac-a344a95feb65.png)
 
-
 ## **2.11 Obtención de cadena con representación decimal**
+
+En lenguaje ensamblador, para obtener una cadena con la representación decimal de un número, se puede seguir el siguiente procedimiento:
+
+1. Guardar el número en un registro o en la memoria.
+2. Dividir el número por 10 y guardar el resto en un registro o en la memoria.
+3. Dividir el número por 10 de nuevo y guardar el resto en otro registro o en la memoria.
+4. Repetir el paso anterior hasta que el número se haya dividido completamente y se haya obtenido un resto de cero.
+5. Convertir cada resto obtenido en el paso anterior en su correspondiente carácter ASCII de la representación decimal (por ejemplo, el resto 0 se convierte en el carácter '0', el resto 1 se convierte en el carácter '1', y así sucesivamente).
+6. Concatenar los caracteres obtenidos en el paso anterior en una cadena, comenzando desde el último carácter obtenido hasta el primer carácter obtenido.
+7. La cadena resultante es la representación decimal del número original.
+
+A continuación se muestra un ejemplo de código en ensamblador x86 para obtener la representación decimal de un número en el registro eax y almacenarla en una cadena en la memoria:
+
+![image](https://user-images.githubusercontent.com/111895496/222533254-9de9801f-8e8e-4d50-8884-6d5fcfea8afd.png)
+
+En este ejemplo, la cadena resultante se almacena en la variable buffer en la sección de datos del programa. El puntero a esta cadena se carga en el registro ecx, y la posición actual en la cadena se mantiene en el registro edx. Cada vez que se divide el número en eax por 10, el resto se convierte en un carácter ASCII decimal y se almacena en la posición actual de la cadena en ecx+edx. Después de cada división, la posición actual se incrementa en 1 en edx. Cuando se ha obtenido un resto de cero, la cadena resultante se ha construido y se puede imprimir usando la syscall write. Finalmente, el programa
 
 ## **2.12 Instrucciones lógicas**
 
+En lenguaje ensamblador, las instrucciones lógicas son aquellas que realizan operaciones lógicas bit a bit sobre los datos. Estas instrucciones se utilizan con frecuencia en programación de sistemas y programación de bajo nivel para manipular datos a nivel de bits. Las principales instrucciones lógicas son las siguientes:
+
+AND: La instrucción AND realiza una operación lógica AND bit a bit entre dos operandos y almacena el resultado en el primer operando. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222533621-71f0f262-916d-4147-8d7a-1c6537449300.png)
+
+OR: La instrucción OR realiza una operación lógica OR bit a bit entre dos operandos y almacena el resultado en el primer operando. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222533657-ce49b412-e61b-4491-92b2-df3a767e3fb9.png)
+
+XOR: La instrucción XOR realiza una operación lógica XOR bit a bit entre dos operandos y almacena el resultado en el primer operando. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222533696-3b9d1a01-933f-40f0-b830-9744111aa22e.png)
+
+NOT: La instrucción NOT realiza una operación lógica NOT bit a bit sobre un operando y almacena el resultado en el mismo operando. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222533736-6c6895d3-3b9b-4e15-b3a8-7ee08ca5f372.png)
+
+TEST: La instrucción TEST realiza una operación lógica AND bit a bit entre dos operandos, pero no almacena el resultado. En su lugar, actualiza los bits de estado del procesador (el registro FLAGS) para indicar si los bits que se establecen en el segundo operando también están establecidos en el primer operando. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222533782-1a21bf52-7928-4907-9f8a-35b68e96736d.png)
+
+Estas son las principales instrucciones lógicas en lenguaje ensamblador. Estas instrucciones se pueden combinar con otras instrucciones para realizar operaciones más complejas en los datos, y son muy útiles para trabajar con datos a nivel de bits.
+
 ## **2.13 Desplazamiento y rotación**
+
+Las instrucciones de desplazamiento y rotación permiten mover los bits de una palabra de datos hacia la izquierda o hacia la derecha, o rotarlos hacia la izquierda o hacia la derecha. Estas instrucciones son útiles para trabajar con datos a nivel de bits y para realizar operaciones aritméticas y lógicas complejas.
+
+Las instrucciones de desplazamiento desplazan los bits de una palabra de datos hacia la izquierda o hacia la derecha, rellenando los bits vacíos con ceros. Las instrucciones de rotación también desplazan los bits, pero en lugar de llenar los bits vacíos con ceros, mueven los bits que se desplazan al final de la palabra a la posición inicial de la palabra.
+
+Las instrucciones de desplazamiento y rotación más comunes son las siguientes:
+
+**Desplazamiento a la izquierda (SHL o SAL):** La instrucción SHL (o SAL) desplaza los bits de una palabra de datos hacia la izquierda y rellena los bits vacíos con ceros. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222534270-4bfda168-afa8-4f87-8522-ca307124726f.png)
+
+Donde destino es el operando que se va a desplazar y count es la cantidad de bits que se van a desplazar. Por ejemplo, la instrucción SHL AX, 1 desplaza los bits del registro AX hacia la izquierda en una posición y rellena el bit vacío con cero.
+
+**Desplazamiento a la derecha (SHR):** La instrucción SHR desplaza los bits de una palabra de datos hacia la derecha y rellena los bits vacíos con ceros. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222534334-f8c37612-fd1c-420a-829c-b724d7ea93dc.png)
+
+Donde destino es el operando que se va a desplazar y count es la cantidad de bits que se van a desplazar. Por ejemplo, la instrucción SHR AX, 1 desplaza los bits del registro AX hacia la derecha en una posición y rellena el bit vacío con cero.
+
+**Rotación a la izquierda (ROL):** La instrucción ROL rota los bits de una palabra de datos hacia la izquierda, moviendo los bits que se desplazan al final de la palabra a la posición inicial de la palabra. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222534466-b48ad738-bc8f-4912-8513-fe07fd6e5d0a.png)
+
+Donde destino es el operando que se va a rotar y count es la cantidad de bits que se van a rotar. Por ejemplo, la instrucción ROL AX, 1 rota los bits del registro AX hacia la izquierda en una posición y mueve el bit que se desplaza al final de la palabra a la posición inicial de la palabra.
+
+**Rotación a la derecha (ROR):** La instrucción ROR rota los bits de una palabra de datos hacia la derecha, moviendo los bits que se desplazan al final de la palabra a la posición inicial de la palabra. Su sintaxis es la siguiente:
+
+![image](https://user-images.githubusercontent.com/111895496/222534600-da988432-7ba8-4aa0-9225-eba5e84ab92a.png)
+
+Donde destino es el operando que se va a rotar y count es la cantidad de bits que se van a rotar.
 
 ## **2.14 Obtención de una cadena con la representación hexadecimal**
 
