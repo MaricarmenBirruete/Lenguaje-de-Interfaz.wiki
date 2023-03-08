@@ -50,3 +50,49 @@ En conclusión, puedo decir que un programa tan sencillo nos deja gran sabor de 
 **REFERENCIAS**
 
 Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
+
+### **PRACTICA No 3 "SUMA"**
+
+[PRACTICA 3 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925410/PRACTICA.3.U2.pdf)
+
+**RESUMEN**
+
+Veremos operaciones en este caso una suma de valores convirtiendo a ASCII y que se muestre cuento el valor sea mayor a 10.
+
+**OBJETIVO**
+
+El objetivo de esta practica es seguir conociendo el lenguaje ensamblador, realizar una suma de dos números y explicar el procedimiento.
+
+**INTRODUCCIÓN**
+
+En esta práctica, presentaremos un código en ensamblador para sumar dos números. Este código utiliza las instrucciones específicas de la arquitectura de la computadora para realizar la operación de suma. 
+
+**METODOLOGÍA**
+
+![image](https://user-images.githubusercontent.com/111895496/223854304-a8f1876b-bac8-4d35-b2b5-254f0344b2fd.png)
+
+Se puede observar el código terminado y explicado línea por línea.
+
+![image](https://user-images.githubusercontent.com/111895496/223854350-67699c3f-44c0-4a1b-92ee-e75124456992.png)
+ 
+Se crear el archivo y se ejecuta.
+
+**RESULTADOS**
+
+Como resultado podemos observar que al ejecutar el programa se ejecuta correctamente.
+ 
+![image](https://user-images.githubusercontent.com/111895496/223854436-621ca140-e54f-41fb-8759-554ba3bf89f0.png)
+
+**ANÁLISIS**
+
+La práctica finalizo correctamente. Como resultado, obtenemos la suma de estos números en la consola, por lo que sabemos que hemos hecho un buen trabajo al crear nuestro código
+
+**CONCLUSIONES**
+
+En conclusión, fue un poco complicado ya que está subiendo de nivel este lenguaje, pero en mi opinión vamos bien con el aprendizaje.
+
+**REFERENCIAS**
+
+Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
