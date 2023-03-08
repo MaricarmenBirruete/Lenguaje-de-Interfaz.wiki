@@ -1,4 +1,4 @@
-PRACTICA No 1
+## **PRACTICA No 1**
 
 
 ## **PRACTICA No 2 "HOLA MUNDO"**
@@ -52,7 +52,7 @@ En conclusión, puedo decir que un programa tan sencillo nos deja gran sabor de 
 Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
 
 
-### **PRACTICA No 3 "SUMA"**
+## **PRACTICA No 3 "SUMA"**
 
 [PRACTICA 3 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925410/PRACTICA.3.U2.pdf)
 
