@@ -172,8 +172,6 @@ Se puede observar el código terminado y explicado línea por línea.
 
 Se crear el archivo y se ejecuta.
 
-
-
 **RESULTADOS**
 
 Como resultado podemos observar que al ejecutar el programa se ejecuta correctamente.
@@ -191,4 +189,245 @@ En conclusión, fue un poco complicado ya que está subiendo de nivel este lengu
 **REFERENCIAS**
 
 Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
+
+
+## **PRACTICA No 6 "DIVISION"**
+
+[PRACTICA 6 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925533/PRACTICA.6.U2.pdf)
+
+**RESUMEN**
+
+Veremos operaciones en este caso una división de valores convirtiendo a ASCII y que se muestre cuento el valor sea mayor a 10.
+
+**OBJETIVO**
+
+El objetivo de esta práctica es seguir conociendo el lenguaje ensamblador, realizar una división de dos números y explicar el procedimiento.
+
+**INTRODUCCIÓN**
+
+En esta práctica, presentaremos un código en ensamblador para dividir dos números. Este código utiliza las instrucciones específicas de la arquitectura de la computadora para realizar la división. 
+
+**METODOLOGÍA**
+
+![image](https://user-images.githubusercontent.com/111895496/223858333-e298dcb1-f80d-4fc1-8bae-825d8616491e.png)
+ 
+Se puede observar el código terminado y explicado línea por línea.
+
+![image](https://user-images.githubusercontent.com/111895496/223858287-b7c558bf-099e-4b69-b581-4ce1396c46ff.png)
+
+Se crear el archivo y se ejecuta.
+
+**RESULTADOS**
+
+Como resultado podemos observar que al ejecutar el programa se ejecuta correctamente.
+
+![image](https://user-images.githubusercontent.com/111895496/223858233-19b93ee9-9e74-439b-ba7e-c5d8f8c74ebd.png)
+
+**ANÁLISIS**
+
+La práctica finalizo correctamente. Como resultado, obtenemos la división de estos números en la consola, por lo que sabemos que hemos hecho un buen trabajo al crear nuestro código.
+
+**CONCLUSIONES**
+
+En conclusión, fue un poco complicado ya que está subiendo de nivel este lenguaje, pero en mi opinión vamos bien con el aprendizaje, ha subido más las dificultad, pero esto está interesante.
+
+**REFERENCIAS**
+
+Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
+
+## **PRACTICA No 7 "DESPLAZAMIENTO IZQUIERDA**
+
+[PRACTICA 7 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925550/PRACTICA.7.U2.pdf)
+
+**RESUMEN**
+
+Esta práctica describe el procedimiento para crear un programa en ensamblador para desplazar un conjunto de datos hacia la izquierda. Se utilizo el comando **shl** para el desplazamiento hacia la izquierda.
+
+**OBJETIVO**
+
+El objetivo de esta práctica es explicar el proceso de cómo crear un programa en ensamblador para realizar un desplazamiento de conjuntos de datos hacia la izquierda.
+
+**INTRODUCCIÓN**
+
+El desplazamiento a la izquierda es una operación común en la programación de microcontroladores. Es una técnica que se utiliza para mover bits en una dirección determinada en la memoria.
+
+**METODOLOGÍA**
+  
+![image](https://user-images.githubusercontent.com/111895496/223858869-38879f39-da9b-4fd0-8682-53122c377553.png)
+
+Se observa el código finalizado.
+
+![image](https://user-images.githubusercontent.com/111895496/223858886-7f1681b4-cfde-40c6-a717-006411ba80ba.png)
+
+Se crea el archivo y se ejecuta. 
+
+**RESULTADOS**
+
+Al ejecutar correctamente el comando podemos observar que se ejecuta correctamente el código.
+ 
+![image](https://user-images.githubusercontent.com/111895496/223858709-38c4073f-d02c-4264-b17e-af2c9ad4fc32.png)
+
+**ANÁLISIS**
+
+El análisis de los resultados mostró que el programa funciona correctamente y cumple con los requisitos establecidos.
+
+**CONCLUSIONES**
+
+En conclusión, el proceso de creación de un programa en ensamblador para desplazar los datos hacia la izquierda fue correctamente, con estas prácticas va subiendo mucho más el nivel y se puede aprender mucho más. 
+
+**REFERENCIAS**
+
+Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
+
+## **PRACTICA No 8 "DESPLAZAMIENTO DERECHA"**
+
+[PRACTICA 8 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925576/PRACTICA.8.U2.pdf)
+
+**RESUMEN**
+
+En esta práctica hacemos uso del comando **shr** para realizar un desplazamiento hacia la derecha y así poder visualizar la impresión en consola.
+
+**OBJETIVO**
+
+El objetivo de esta practica es entender y comprender el funcionamiento de las operaciones de desplazamiento en lenguaje ensamblador para obtener valores con el comando **shr**.
+
+**INTRODUCCIÓN**
+
+El comando **shr** en Ensamblador es una instrucción que realiza un desplazamiento lógico hacia la derecha de los bits de un operando. Esto significa que los bits se mueven una cierta cantidad de posiciones hacia la derecha, y los bits menos significativos se pierden mientras que los más significativos se rellenan con ceros. El comando shr puede ser útil para realizar operaciones aritméticas como multiplicaciones o divisiones por potencias de dos.
+Para comprender un poco mejor lo mencionado, en esta práctica vamos a hacer un programa en Ensamblador que desplace los bits hacia la derecha haciendo uso de un operando a desplazar y nuestro contador.
+
+**METODOLOGÍA**
+
+![image](https://user-images.githubusercontent.com/111895496/223859604-4c36418f-6075-447b-aeec-a177d0cb23f5.png)
+
+Observamos el código terminado.
+
+![image](https://user-images.githubusercontent.com/111895496/223859350-b1d4e63e-1d7f-4843-8a0b-1ff05850a566.png)
+
+Se crea el código y se ejecuta.
+
+**RESULTADOS**
+
+Al ejecutar el comando correctamente se observa que se ejecuta a la perfección. 
+
+![image](https://user-images.githubusercontent.com/111895496/223859290-ba810229-19f5-4caf-8e42-a71a96cca2fb.png)
+
+**ANÁLISIS**
+
+El análisis de esta práctica mostró que el programa funciona correctamente.
+
+**CONCLUSIONES**
+
+En conclusión, esta practica tuvo como finalidad la creación de un programa en ensamblador donde se hace un desplazamiento hacia la derecha y tuvimos un excelente resultado.
+
+**REFERENCIAS**
+
+Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
+
+
+## **PRACTICA No 9 "ROTACION A LA IZQUIERDA"**
+
+[PRACTICA 9 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925598/PRACTICA.9.U2.pdf)
+
+**RESUMEN**
+
+En esta práctica se hará uso del comando **rol** para realizar una rotación a la izquierda y así poder imprimir en consola.
+
+**OBJETIVO**
+
+El objetivo de esta practica en seguir conociendo el funcionamiento del lenguaje ensamblador.
+
+**INTRODUCCIÓN**
+
+El comando **rol** es una instrucción que realiza un desplazamiento rotatorio hacia la izquierda de los bits de un operador. Esto significa que los bits se mueven una cierta cantidad de posiciones hacia la izquierda, y el bit más significativo se desplaza al flag C y al bit menos significativo del operando.
+
+**METODOLOGÍA**
+
+**Section .data**
+
+Definimos las variables a utilizar para la ejecución de este programa. En este caso solo definimos nuestras variables para realizar un salto de línea.
+
+**Section .bss**
+
+Definimos la variable resultada. AL definirla en esta sección almacenamos un byte en memoria para el almacenamiento de la variable.
+
+**Section .text**
+
+Definimos el punto de entrada al programa e iniciamos la ejecución. Con la instrucción mov bl, 128 movemos el numero 128 al registro BL. Acto seguido, con la instrucción rol bl, 1 realizamos una rotación circular a la izquierda en dicho registro. Después, sumamos 48 al registro bl después de realizar la rotación para poder convertirlo al valor correcto de acuerdo con la tabla ASCII.
+
+![image](https://user-images.githubusercontent.com/111895496/223860686-628cfd72-ce68-403f-872e-bb4c48baa284.png)
+
+**RESULTADOS**
+
+Podemos observar como al ejecutar correctamente los comandos nos imprime el resultado satisfactoriamente.
+ 
+![image](https://user-images.githubusercontent.com/111895496/223860542-1777c051-9781-4120-bd2a-84183e410776.png)
+
+**ANÁLISIS**
+
+Se puede observar que la ejecución fue correcta y los resultados muy satisfactorios y así podemos decir que la práctica fue exitosa.
+
+**CONCLUSIONES**
+
+Las practicas han subido de nivel y así nuestro nivel de aprendizaje crece, podemos decir que con esta practica queda un poco más claro el lenguaje ensamblador.
+
+**REFERENCIAS**
+
+Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
+
+## **PRACTICA No 10 "ROTACION A LA DERECHA"**
+
+[PRACTICA 10 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925611/PRACTICA.10.U2.pdf)
+
+**RESUMEN**
+
+En esta práctica se hará uso del comando **ror** para realizar una rotación a la derecha y así poder imprimir en consola.
+
+**OBJETIVO**
+
+El objetivo de esta práctica en seguir conociendo el funcionamiento del lenguaje ensamblador.
+
+**INTRODUCCIÓN**
+
+El comando **ror** es una instrucción que realiza un desplazamiento rotatorio hacia la derecha de los bits de un operador. Esto significa que los bits se mueven una cierta cantidad de posiciones hacia la derecha, y el bit más significativo se desplaza al flag C y al bit menos significativo del operando.
+
+**METODOLOGÍA**
+
+**Section .data**
+
+Definimos las variables a utilizar para la ejecución de este programa. En este caso solo definimos nuestras variables para realizar un salto de línea.
+
+**Section .bss**
+
+Definimos la variable resultada. AL definirla en esta sección almacenamos un byte en memoria para el almacenamiento de la variable.
+
+**Section .text**
+
+Definimos el punto de entrada al programa e iniciamos la ejecución. Con la instrucción mov bl, 128 movemos el numero 128 al registro BL. Acto seguido, con la instrucción rol bl, 1 realizamos una rotación circular a la izquierda en dicho registro. Después, sumamos 48 al registro bl después de realizar la rotación para poder convertirlo al valor correcto de acuerdo con la tabla ASCII.
+ 
+![image](https://user-images.githubusercontent.com/111895496/223861077-bdf5c504-bb81-4564-ad28-cb629307d803.png)
+
+**RESULTADOS**
+
+Podemos observar cómo al ejecutar correctamente los comandos nos imprime el resultado satisfactoriamente.
+
+![image](https://user-images.githubusercontent.com/111895496/223861069-25959ed2-4027-4853-82d0-3117d2a5234e.png)
+
+**ANÁLISIS**
+
+Se puede observar que la ejecución fue correcta y los resultados muy satisfactorios y así podemos decir que la práctica fue exitosa.
+
+**CONCLUSIONES**
+
+Las practicas han subido de nivel y así nuestro nivel de aprendizaje crece, podemos decir que con esta práctica queda un poco más claro el lenguaje ensamblador.
+
+**REFERENCIAS**
+
+Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
 
