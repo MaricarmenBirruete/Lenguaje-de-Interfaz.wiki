@@ -1,7 +1,7 @@
 PRACTICA No 1
 
 
-### **PRACTICA No 2 "HOLA MUNDO"**
+## **PRACTICA No 2 "HOLA MUNDO"**
 
 [PRACTICA 2 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925354/PRACTICA.2.U2.pdf)
 
