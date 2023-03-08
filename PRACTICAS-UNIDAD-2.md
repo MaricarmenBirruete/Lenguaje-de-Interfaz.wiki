@@ -146,4 +146,49 @@ En conclusión, fue un poco complicado ya que está subiendo de nivel este lengu
 Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
 
 
+## **PRACTICA No 5 "MULTIPLICACION"**
+
+[PRACTICA 5 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925504/PRACTICA.5.U2.pdf)
+
+**RESUMEN**
+
+Veremos operaciones en este caso una multiplicación de valores convirtiendo a ASCII y que se muestre cuento el valor sea mayor a 10.
+
+**OBJETIVO**
+
+El objetivo de esta práctica es seguir conociendo el lenguaje ensamblador, realizar una multiplicación de dos números y explicar el procedimiento.
+
+**INTRODUCCIÓN**
+
+En esta práctica, presentaremos un código en ensamblador para multiplicar dos números. Este código utiliza las instrucciones específicas de la arquitectura de la computadora para realizar la multiplicación. 
+
+**METODOLOGÍA**
+
+![image](https://user-images.githubusercontent.com/111895496/223857304-3d3da8cb-dd48-4c8a-a485-a5f1e602f403.png)
+
+Se puede observar el código terminado y explicado línea por línea.
+
+![image](https://user-images.githubusercontent.com/111895496/223857284-7d377506-4f41-4de0-af93-334de677f29f.png)
+
+Se crear el archivo y se ejecuta.
+
+
+
+**RESULTADOS**
+
+Como resultado podemos observar que al ejecutar el programa se ejecuta correctamente.
+ 
+![image](https://user-images.githubusercontent.com/111895496/223857253-57819d21-9cb9-4095-9ea5-568c8d9dd802.png)
+
+**ANÁLISIS**
+
+La práctica finalizo correctamente. Como resultado, obtenemos la multiplicación de estos números en la consola, por lo que sabemos que hemos hecho un buen trabajo al crear nuestro código
+
+**CONCLUSIONES**
+
+En conclusión, fue un poco complicado ya que está subiendo de nivel este lenguaje, pero en mi opinión vamos bien con el aprendizaje, ha subido más las dificultad, pero esto esta interesante.
+
+**REFERENCIAS**
+
+Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
 
