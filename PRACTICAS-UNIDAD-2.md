@@ -1,8 +1,7 @@
 PRACTICA No 1
 
 
-
-**### PRACTICA No 2 "HOLA MUNDO"**
+### **PRACTICA No 2 "HOLA MUNDO"**
 
 **RESUMEN**
 
