@@ -28,10 +28,14 @@ Podemos observar el código terminado y cada línea explica su funcionamiento.
 Buscamos el archivo creado y lo ejecutamos.
 
 En cuanto a los registros utilizados
-•	eax se utiliza para almacenar el número de la llamada al sistema. 
-•	ebx se utiliza para almacenar el descriptor de archivo y, en este caso, se utiliza para especificar la salida estándar. 
-•	ecx se utiliza para almacenar la dirección de memoria donde está almacenado el mensaje. 
-•	edx se utiliza para almacenar la longitud del mensaje.
+
+•**eax** se utiliza para almacenar el número de la llamada al sistema.
+ 
+•**ebx** se utiliza para almacenar el descriptor de archivo y, en este caso, se utiliza para especificar la salida estándar. 
+
+•**ecx** se utiliza para almacenar la dirección de memoria donde está almacenado el mensaje. 
+•**edx** se utiliza para almacenar la longitud del mensaje.
+
 
 **RESULTADOS**
 
