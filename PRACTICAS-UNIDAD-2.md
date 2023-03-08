@@ -96,3 +96,50 @@ En conclusión, fue un poco complicado ya que está subiendo de nivel este lengu
 
 Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
 
+
+## **PRACTICA No 4 "RESTA"**
+
+[PRACTICA 4 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10925438/PRACTICA.4.U2.pdf)
+
+**RESUMEN**
+
+Veremos operaciones en este caso una resta de valores convirtiendo a ASCII y que se muestre cuento el valor sea mayor a 10.
+
+**OBJETIVO**
+
+El objetivo de esta práctica es seguir conociendo el lenguaje ensamblador, realizar una resta de dos números y explicar el procedimiento.
+
+**INTRODUCCIÓN**
+
+En esta práctica, presentaremos un código en ensamblador para restar dos números. Este código utiliza las instrucciones específicas de la arquitectura de la computadora para realizar la operación de resta. 
+
+**METODOLOGÍA**
+
+![image](https://user-images.githubusercontent.com/111895496/223855263-f25fcb92-c749-46bb-955e-bc14ed46576f.png)
+
+Se puede observar el código terminado y explicado línea por línea.
+
+![image](https://user-images.githubusercontent.com/111895496/223855163-4e47a31c-566a-41db-9ba6-0002724e269a.png)
+ 
+Se crear el archivo y se ejecuta.
+
+**RESULTADOS**
+
+Como resultado podemos observar que al ejecutar el programa se ejecuta correctamente.
+
+![image](https://user-images.githubusercontent.com/111895496/223855228-7f84cd1a-3821-4e68-96c5-de1998dae4d1.png)
+
+**ANÁLISIS**
+
+La práctica finalizo correctamente. Como resultado, obtenemos la resta de estos números en la consola, por lo que sabemos que hemos hecho un buen trabajo al crear nuestro código.
+
+**CONCLUSIONES**
+
+En conclusión, fue un poco complicado ya que está subiendo de nivel este lenguaje, pero en mi opinión vamos bien con el aprendizaje.
+
+**REFERENCIAS**
+
+Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
+
+
