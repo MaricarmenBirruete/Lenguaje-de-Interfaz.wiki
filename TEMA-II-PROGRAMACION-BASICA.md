@@ -375,8 +375,31 @@ Donde destino es el operando que se va a rotar y count es la cantidad de bits qu
 
 ## **2.14 Obtención de una cadena con la representación hexadecimal**
 
+La obtención de una cadena con la representación hexadecimal de un valor numérico se puede realizar de diferentes maneras dependiendo de la arquitectura del procesador y del ensamblador utilizado.
+
+A modo de ejemplo, en la arquitectura x86 y utilizando el ensamblador NASM, se podría realizar de la siguiente manera:
+
+![image](https://user-images.githubusercontent.com/111895496/224381483-27c8651a-6722-4fef-bf9e-950054bf7d2b.png)
+
+Este ejemplo toma un valor numérico de 16 bits definido en la sección .data y lo convierte a una cadena con la representación hexadecimal, utilizando operaciones aritméticas y la pila para almacenar los dígitos. Cabe destacar que esta es solo una posible implementación y puede variar según la arquitectura del procesador y el ensamblador utilizado.
 
 ## **2.15 Captura y almacenamiento de datos numéricos**
 
+la captura y almacenamiento de datos numéricos puede variar según la arquitectura del procesador y el ensamblador utilizado. Se presentan algunos ejemplos de cómo se podría realizar en la arquitectura x86 y utilizando el ensamblador NASM:
+
+Captura de un número entero de 16 bits desde el teclado y almacenamiento en una variable:
+
+![image](https://user-images.githubusercontent.com/111895496/224382022-37450291-d9cb-4bd6-b00e-dc6b8c4f412b.png)
+
+En este ejemplo, se utiliza la función de interrupción 0x10 con el valor 0x0A para leer una cadena desde el teclado y almacenarla en la dirección de memoria indicada por el registro dx, que contiene la dirección de memoria de la variable 'numero'. Posteriormente, se mueve el valor almacenado en la dirección de memoria de 'numero' a un registro de 16 bits para su posterior procesamiento.
+
+* Captura de un número entero de 32 bits desde el teclado y almacenamiento en una variable:
+
+![image](https://user-images.githubusercontent.com/111895496/224382210-ad248f52-6c52-43da-b52e-236ad09293d2.png)
+
+En este ejemplo, se utiliza la función de interrupción 0x10 con el valor 0x0A para leer una cadena desde el teclado y almacenarla en la dirección de memoria indicada por el registro edx, que contiene la dirección de memoria de la variable 'numero'. Posteriormente, se mueve el valor almacenado en la dirección de memoria de 'numero' a un registro de 32 bits para su posterior procesamiento.
+
+Cabe destacar que la captura y almacenamiento de datos numéricos puede variar según la arquitectura del procesador y el ensamblador utilizado, por lo que es importante consultar la documentación correspondiente para realizar la implementación adecuada.
 
 ## **2.16 Operaciones básicas sobre archivos de disco**
+
