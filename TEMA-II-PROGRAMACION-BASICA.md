@@ -403,3 +403,24 @@ Cabe destacar que la captura y almacenamiento de datos numéricos puede variar s
 
 ## **2.16 Operaciones básicas sobre archivos de disco**
 
+Las operaciones básicas sobre archivos de disco se realizan utilizando interrupciones del sistema operativo. Aquí hay algunas operaciones comunes:
+
+**Abrir un archivo:**
+
+Para abrir un archivo, se utiliza la interrupción 21h con el subfunción 3Dh. El nombre del archivo y el modo de acceso (lectura, escritura, etc.) se pasan como parámetros. El descriptor de archivo se devuelve en el registro AX.
+
+**Leer desde un archivo:**
+
+Para leer desde un archivo, se utiliza la interrupción 21h con el subfunción 3Fh. El descriptor de archivo y el búfer de destino se pasan como parámetros. El número de bytes leídos se devuelve en el registro AX.
+
+**Escribir en un archivo:**
+
+Para escribir en un archivo, se utiliza la interrupción 21h con el subfunción 40h. El descriptor de archivo y el búfer de origen se pasan como parámetros. El número de bytes escritos se devuelve en el registro AX.
+
+**Cerrar un archivo:**
+
+Para cerrar un archivo, se utiliza la interrupción 21h con el subfunción 3Eh. El descriptor de archivo se pasa como parámetro.
+
+![image](https://user-images.githubusercontent.com/111895496/224604530-27c14358-d4b1-4273-b483-caa1031acbaa.png)
+
+Este ejemplo abre el archivo "archivo.txt" en modo de lectura, lee hasta 100 bytes del archivo en el búfer "buffer", cierra el archivo y sale del programa.
