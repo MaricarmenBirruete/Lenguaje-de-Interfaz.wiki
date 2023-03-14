@@ -1,5 +1,64 @@
 ## **PRACTICA No 1**
 
+https://youtu.be/y8MG8ZsPxcA
+
+[PRACTICA 1 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/10964423/PRACTICA.1.U2.pdf)
+
+**Resumen**
+
+Se realizó un medio sumador simulando compuertas lógicas en Minecraft con redstone y antorchas del mismo material y comprobando su funcionamiento con una tabla de verdad.
+
+**Objetivo**
+
+El objetivo de esta práctica es conocer el funcionamiento de las compuertas lógicas construyendo un medio sumador en Minecraft.
+
+**Introducción**
+
+Un medio sumador es un tipo de sumador, un circuito electrónico que realiza la suma de números. La mitad del sumador es capaz de sumar dos dígitos binarios simples y proporcionar el resultado más un valor de acarreo. Tiene dos entradas, llamadas A y B, y dos salidas S (sum) y C (carry). La representación común utiliza una puerta lógica XOR y una puerta lógica AND. Para comprender mejor su funcionamiento, en la presente practica se construirá el medio sumador utilizando componentes de Minecraft para simular las compuertas y salidas de este circuito.
+
+**Metodología**
+
+**Compuerta XOR**
+
+![image](https://user-images.githubusercontent.com/111895496/224905106-56e6bb8a-fc39-4cf2-af73-719b0b479029.png)
+ 
+**Compuerta AND**
+
+![image](https://user-images.githubusercontent.com/111895496/224905139-313d53bd-302b-41eb-acb8-f97f9ed402bb.png)
+
+Materiales y componentes utilizados:
+
+•	Polvo de redstone, repetidores de redstone y antorchas de redstone.
+
+•	Dos palancas.
+
+•	Bloques de cualquier tipo.
+
+•	1 compuerta XOR
+
+•	1 compuerta AND.
+
+Una vez construidas las compuertas utilizando los materiales y componentes que involucran al redstone, nos apoyamos con las palancas para simular la entrada de 1's y 0's en nuestro medio sumador. Al ir introduciendo estos valores podremos ver las salidas como "sum" y "carry" al ver la reacción en los componentes utilizados como salidas (un pistón y lámparas de redstone en este caso). Siguiendo la guía de la tabla de verdad en la siguiente imagen, el pistón se activará cuando se introduzca POR LO MENOS un 1 en las entradas del sumador. Por otro lado, la lampará de redstone se activará SOLAMENTE si se introducen dos 1's en ambas entradas del sistema, de lo contrario no encenderá. Si tenemos dos 0's como entrada ninguna de las salidas mostrará cambios. Su explicación es bastante sencilla guiándonos con la tabla de verdad, para analizar más a fondo el funcionamiento puedes checar el vídeo explicativo anexado en las referencias de esta práctica.
+
+![image](https://user-images.githubusercontent.com/111895496/224905186-3fffe6c6-8340-4693-a84e-32da8502f1ca.png)
+ 
+**Resultados**
+
+![image](https://user-images.githubusercontent.com/111895496/224905276-a6a20d23-93f0-4a81-93f4-04d0097d4677.png)
+
+**Análisis**
+
+La práctica resulto ser exitosa al comprobar su correcto funcionamiento con la tabla de verdad perteneciente al medio sumador. 
+
+**Conclusion**
+
+En conclusión, esta practica fue un algo interesante ya que no había echo algo igual antes, se tuvo la oportunidad de conocer nuevas herramientas de apoyo para la creación del medio sumador.
+
+**Referencias**
+
+•	[Vídeo explicativo medio sumador](https://www.youtube.com/watch?v=D_j32KnxJsw)
+
+•	Teja, R. (2021, 20 abril). Binary Adder and Subtractor. Electronics Hub. https://www.electronicshub.org/binary-adder-and-subtractor/
 
 ## **PRACTICA No 2 "HOLA MUNDO"**
 
