@@ -493,8 +493,9 @@ Las practicas han subido de nivel y así nuestro nivel de aprendizaje crece, pod
 
 Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
 
+### **PRACTICA 11 "ENTRADA DE DATOS EN CONSOLA" **
 
-** ### PRACTICA 11 "ENTRADA DE DATOS EN CONSOLA" **
+[PRACTICA 11 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/11006956/PRACTICA.11.U2.pdf)
 
 **RESUMEN**
 
