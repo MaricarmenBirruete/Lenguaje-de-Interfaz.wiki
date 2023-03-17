@@ -406,6 +406,10 @@ El comando **rol** es una instrucción que realiza un desplazamiento rotatorio h
 
 **METODOLOGÍA**
 
+![image](https://user-images.githubusercontent.com/111895496/226068655-28ba8ccc-eb75-4d20-82dc-02db991edec5.png)
+
+![image](https://user-images.githubusercontent.com/111895496/226068668-c07dc955-59fc-45bb-b1ba-338122902f00.png)
+
 **Section .data**
 
 Definimos las variables a utilizar para la ejecución de este programa. En este caso solo definimos nuestras variables para realizar un salto de línea.
@@ -488,5 +492,58 @@ Las practicas han subido de nivel y así nuestro nivel de aprendizaje crece, pod
 **REFERENCIAS**
 
 Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
+
+
+### **PRACTICA 11 "ENTRADA DE DATOS EN CONSOLA" **
+
+**RESUMEN**
+
+En esta practica se desarrollará un programa que permita al usuario a ingresar un numero y que este mismo aparezca en consola.
+
+**OBJETIVO**
+
+Leer datos ingresados por el teclado y mostrarlos en consola.
+
+**INTRODUCCIÓN**
+
+En esta práctica hacemos uso del teclado para leer y guardar datos en variables. Para ello, se ejecutará el programa en la consola y se utilizaran llamadas al sistema para realizar operaciones de E/S.
+
+**METODOLOGIA**
+  
+
+Section .data
+
+Definimos las variables a utilizar para la ejecución de este programa. A continuación, se explica a continuación que y que fue definido en esta sección:
+
+Msg1: Es una cadena de caracteres que fue definida para contener el mensaje "Introducir un numero" y un carácter de salto de línea (representado por 10 en código ASCII).
+
+Msg1Len: Es una constante que definimos haciendo uso del operador equ, fue hecha para almacenar la longitud de la cadena Msg1.
+
+Msg2: Es una cadena de caracteres que fue definida para contener el mensaje "El número que ingresaste es: ".
+
+Msg2Len: Es una constante que definimos haciendo uso del operador equ, fue hecha para almacenar la longitud de la cadena Msg2.
+
+Msg3: Es un carácter para definir un salto de línea.
+
+numero: Es una variable que se utiliza para almacenar el número ingresado por el usuario.
+
+**RESULTADOS**
+
+Observamos en consola el resultado de ingresar un número.
+
+![image](https://user-images.githubusercontent.com/111895496/226068403-4b3899fd-ffa4-4333-b9ba-4a135ef91e7c.png)
+ 
+**ANALISIS**
+
+La práctica fue simple y muy fácil de realizar. Se observo que el código estaba bien realizado y así se ejecutó correctamente.
+
+**CONCLUSION**
+
+En conclusión, esta práctica subió un poco de nivel comparada con las anteriores así mismo vamos aprendiendo mucho más de este lenguaje y se comprende lo que se está haciendo.
+
+**REFERENCIAS**
+
+Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm
+
 
 
