@@ -494,7 +494,7 @@ Las practicas han subido de nivel y así nuestro nivel de aprendizaje crece, pod
 Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
 
 
-### **PRACTICA 11 "ENTRADA DE DATOS EN CONSOLA" **
+** ### PRACTICA 11 "ENTRADA DE DATOS EN CONSOLA" **
 
 **RESUMEN**
 
@@ -510,6 +510,9 @@ En esta práctica hacemos uso del teclado para leer y guardar datos en variables
 
 **METODOLOGIA**
   
+![image](https://user-images.githubusercontent.com/111895496/226068800-61843190-668f-40c6-af85-3c581a145266.png)
+
+![image](https://user-images.githubusercontent.com/111895496/226068819-259f6b5c-34dc-476c-bc79-2777863d7661.png)
 
 Section .data
 
