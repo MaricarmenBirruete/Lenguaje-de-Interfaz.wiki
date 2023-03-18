@@ -493,7 +493,7 @@ Las practicas han subido de nivel y así nuestro nivel de aprendizaje crece, pod
 
 Lenguaje Ensamblador. (n.d.). Uson.mx. https://www.mat.uson.mx/lcota/Lenguaje%20ensamblador.htm
 
-### **PRACTICA 11 ENTRADA DE DATOS EN CONSOLA**
+### **PRACTICA 11 "ENTRADA DE DATOS EN CONSOLA"**
 
 [PRACTICA 11 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/11006956/PRACTICA.11.U2.pdf)
 
@@ -549,5 +549,95 @@ En conclusión, esta práctica subió un poco de nivel comparada con las anterio
 
 Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm
 
+### **PRACTICA 12 "SALTOS INCONDICIONALES"**
+
+[PRACTICA 12 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/11007007/PRACTICA.12.U2.pdf)
+
+**Resumen**
+
+En esta práctica realizaremos un programa en Ensamblador en el que haremos uso por primera vez de los saltos incondicionales.
+
+**Objetivo**
+
+El objetivo de esta práctica es conocer a fondo la instrucción jmp y como utilizarla para nuestros programas en Ensamblador haciendo saltos.
+
+**Introducción**
+
+Los saltos incondicionales se realizan siempre que se ejecuta la instrucción y no depende de ninguna condición como su nombre lo indica. Estos hacen que el programa salte a una nueva dirección y son utilizados para creas bucles, subrutinas, estructuras de selección múltiple.
+
+**Metodología**
+ 
+![image](https://user-images.githubusercontent.com/111895496/226071077-fddcf4bc-a9ad-4509-9bde-d5ea837540e4.png)
+
+Iniciamos definiendo nuestra sección de datos, donde vamos a definir dos cadenas de texto que contienen "Etiqueta 1" y "Etiqueta 2" seguidas de los caracteres 10 y 13 para realizar un salto de línea y finalizar la línea. Después de ello, definimos dos constantes lonmsg1 y lonmsg2 usando equ, con ellas determinamos la longitud de nuestras cadenas en líneas más adelante. Adicionalmente definimos una sección bss para reservar memoria para datos no inicializados, aunque en esta ocasión no estamos haciendo uso de ella.
+
+Definimos el punto de entrada al programa con _start, empezamos ejecutando la primera instrucción para hacer un salto incondicional a la sección etiqueta2, esta función imprime la cadena "etiqueta 2" al igual que la sección etiqueta1 que en su lugar solamente imprime "etiqueta 1".
+
+**Resultados**
+
+Al ejecutar correctamente las instrucciones nos damos cuenta de que el código está bien creado y se ejecuta correctamente.
+
+![image](https://user-images.githubusercontent.com/111895496/226071061-0ad745e4-72d9-424e-8032-e4629096b302.png)
+ 
+**Análisis**
+
+La práctica pudo completarse de manera exitosa y obteniendo los resultados esperados demostrando la funcionalidad que podemos tener en nuestro código al implementar los saltos incondicionales.
+
+**Conclusión**
+
+En conclusión, la practica fue todo un éxito y nos damos cuenta de cómo va subiendo nuestro nivel de aprendizaje.
+
+**Bibliográficas**
+
+NA.
+
+
+### **PRACTICA 13 "SALTOS CONDICIONALES"**
+
+[PRACTICA 13 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/11007029/PRACTICA.13.U2.pdf)
+
+**Resumen**
+
+En esta práctica realizaremos un programa en Ensamblador en el que haremos uso por primera vez de los saltos condicionales.
+
+**Objetivo**
+
+El objetivo de esta práctica es conocer a fondo la instrucción je y como utilizarla para nuestros programas en Ensamblador haciendo saltos.
+
+**Introducción**
+
+Los saltos condicionales son instrucciones que hacen que el programa salte a una dirección nueva solo si se cumple determinada condición. Se usan para crear estructuras de selección simple o múltiple, como IF o SWITCH. 
+
+**Metodología**
+ 
+![image](https://user-images.githubusercontent.com/111895496/226071855-c0d7b680-23ad-4f2b-bc46-d0575d1ec1e2.png)
+
+section .data: nos indica en qué parte de la sección se van a guardar los datos
+
+ section . bss : en esta parte definimos una variable para reservar un byte
+
+ section . text : definimos nuestra función global donde va iniciar nuestro proceso
+
+global _start: Variable global de nuestra función 
+
+_start: Es la función que hará todas las instrucciones en los registros
+
+**Resultados**
+
+Se corre el programa y se ejecuta correctamente.
+
+![image](https://user-images.githubusercontent.com/111895496/226071837-cd477c90-8e5b-4f63-8381-0273fe309d69.png)
+ 
+**Análisis**
+
+La práctica pudo completarse de manera exitosa y obteniendo los resultados esperados.
+
+**Conclusiones**
+
+En conclusión, la practica fue todo un éxito y nos damos cuenta de cómo va subiendo nuestro nivel de aprendizaje.
+
+**Bibliografías**
+
+NA.
 
 
