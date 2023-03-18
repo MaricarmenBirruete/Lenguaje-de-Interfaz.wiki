@@ -640,4 +640,56 @@ En conclusión, la practica fue todo un éxito y nos damos cuenta de cómo va su
 
 NA.
 
+### **PRACTICA 14 "DIVISION CON ENTRADA DE TECLADO"**
 
+[PRACTICA 14 U2.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/11007068/PRACTICA.14.U2.pdf)
+
+**Resumen**
+
+Esta práctica es un pequeño programa en lenguaje ensamblador que muestra cómo solicitar al usuario un dividendo, realizar una división y mostrar el resultado. 
+
+**Objetivo**
+
+El objetivo es solicitar al usuario un dividendo, realizar una división y mostrar el resultado en pantalla.
+
+**Introducción**
+
+El programa deberá solicitar al usuario un dividendo, realizar una división y mostrar el resultado. Además, debe manejar la situación en la que el divisor es cero, mostrando un mensaje de error al usuario. 
+
+**Metodología**
+
+![image](https://user-images.githubusercontent.com/111895496/226072899-f129221c-77f3-4ae2-bfbd-626afdb6f35a.png)
+ 
+La sección .bss define dos variables de memoria llamadas Numero y resultado.
+ 
+Estas variables se utilizan para almacenar los números ingresados por el usuario y el resultado de la división.
+
+En la sección .text, el punto de entrada del programa está marcado con la etiqueta _start.
+
+El programa muestra un mensaje pidiendo al usuario que ingrese un número utilizando la llamada al sistema 4 de Linux, que escribe en la salida estándar.
+
+El programa luego lee un solo carácter del usuario utilizando la llamada al sistema 3 de Linux, que lee desde la entrada estándar.
+
+El programa almacena el número ingresado por el usuario en el registro eax.
+
+Luego, el programa resta 48 del número ingresado para convertir el carácter ASCII del número en su valor entero correspondiente.
+
+El programa compara el número ingresado con cero para asegurarse de que no se intente dividir por cero.
+
+**Resultados**
+
+El programa se ejecutó correctamente. 
+ 
+![image](https://user-images.githubusercontent.com/111895496/226072870-bc4411d1-20a5-4658-bba4-e19e0e994f27.png)
+
+**Análisis**
+
+Esta practica tiene su nivel de complejidad, pero es sencilla de comprender y ejecutar.
+
+**Conclusión**
+
+En conclusión, la practica fue todo un éxito y nos damos cuenta de cómo va subiendo nuestro nivel de aprendizaje. Esta práctica fue exitosa y satisfactoria.
+
+**Referencias**
+
+•	NA
