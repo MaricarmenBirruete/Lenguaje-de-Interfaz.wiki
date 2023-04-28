@@ -47,14 +47,19 @@ Permite abrir procedimientos desde otro programa aunque no se encuentre enlazado
 Enlaza el programa que llama el procedimiento con el que lo contiene, permitiendo utilizarlo como si fuera un procedimiento propio.
 
 Ejemplo:
-public imprime               →       Procedimiento dentro del primero archivo declarado como                                                                         publico.
+public imprime               →       Procedimiento dentro del primero archivo declarado como                                                                     publico.
+
 imprime proc far           →              Declaracion del procedimiento.
+
 mov ah,09h                     →             Código del procedimiento
 int 21h
+
 ret                                     →            Directiva de regreso.
+
 imprime endp                 →            Fin del procedimiento.
 
 extrn imprime:near      →             Se incluye el procedimiento externo imprime en el                                                                                           segundo archivo.
+
 call imprime                   →              Se llama al procedimiento como si fuera local.
 
 ### **3.2 Macros**
