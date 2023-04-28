@@ -62,7 +62,7 @@ extrn imprime:near      →             Se incluye el procedimiento externo impr
 
 call imprime                   →              Se llama al procedimiento como si fuera local.
 
-### **3.2 Macros**
+# **3.2 Macros**
 
 Una macro es un conjunto de instrucciones que pueden ser llamadas utilizando su nombre para ejecutarse dentro de un programa, estas solo se escriben una vez dentro del código y pueden utilizarse las veces que sea necesario.
 
