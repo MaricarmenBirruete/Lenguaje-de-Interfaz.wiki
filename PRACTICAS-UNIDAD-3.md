@@ -117,3 +117,36 @@ La práctica muestra cómo utilizar procedimientos para imprimir mensajes en ens
 
 En conclusión, los procedimientos son una herramienta esencial en la programación en ensamblador ya que permiten escribir código modular y reutilizable. Cada vez sube mas el nivel y se aprende un poco más sobre el lenguaje de alto nivel.
 
+
+# **PRACTICA 4 "MACRO"**
+
+[Practica4U3MBM.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/11358230/Practica4U3MBM.pdf)
+
+**Resumen**
+
+En esta práctica se muestra el uso de las macros en ensamblador. La parte del código que hacía la función de impresión era la macro definida.
+
+**objetivo**
+
+Conocer el concepto de macros en ensamblador
+
+**Introducción**
+
+Las macros en ensamblador son una herramienta muy útil que permite simplificar y acele-rar el proceso de programación en lenguaje ensamblador. Las macros son un conjunto de instrucciones que se pueden definir y llamar varias veces en un programa. 
+
+**metodología**
+
+![image](https://user-images.githubusercontent.com/111895496/235280639-d5ea78f0-5397-4c93-bff1-213fe5bd3f48.png)
+  
+**Resultados**
+
+![image](https://user-images.githubusercontent.com/111895496/235280625-f8fb5512-cf93-439c-91c6-505da48103e2.png)
+ 
+**Análisis**
+
+La practica fue exitosa, y se aprendió mucho de cada una de las líneas.
+
+**Conclusión**
+
+Las macros son una característica útil de los lenguajes ensamblados que permiten definir secuencias de instrucciones que pueden ser reutilizadas en diferentes partes de un pro-grama. El nivel de programación va subiendo y es más entendible con cada ejercicio.
+
