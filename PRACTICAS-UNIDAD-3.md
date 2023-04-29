@@ -75,4 +75,45 @@ La practica fue exitosa, se alcanzo el objetivo y se aprendió mucho mas sobre e
 
 # **PRACTICA 3 "PROCEDIMIENTO"**
 
+[Practica3U3MBM.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/11358212/Practica3U3MBM.pdf)
+
+**Resumen**
+
+La siguiente práctica muestra el uso de procedimientos en ensamblador.
+
+**objetivo**
+
+Conocer el funcionamiento de los procedimientos en ensamblador.
+
+**Introducción**
+
+Los procedimientos de ensamblado son una parte fundamental de la programación en ensamblador. Un procedimiento es un conjunto de instrucciones que realizan una tarea específica dentro de un programa más grande. 
+
+**metodología**
+ 
+![image](https://user-images.githubusercontent.com/111895496/235280302-ee9e71dd-5732-4b57-8a65-bf4a5fffb39f.png)
+
+ La práctica muestra como imprimir un mensaje utilizando procedimientos.
+
+•	Primero se declaran las variables para guardar los mensajes. También se crean va-riables para guardar la longitud de las cadenas.
+
+•	Se define la función para imprimir. Esta función tiene las instrucciones que se repi-ten cada una de las que se quiere imprimir en consola.
+
+•	En el procedimiento principal (_start) se mueven los datos que se necesitan impri-mir a los registros correspondientes.
+
+•	Se llama al procedimiento para imprimir usando la palabra CALL.
+
+•	La función para imprimir retornar utilizando la palabra RET. Es útil porque no hay que utilizar saltos para regresar al punto donde se llamó el procedimiento.
+
+**Resultados**
+ 
+![image](https://user-images.githubusercontent.com/111895496/235280283-ae357a63-b204-4f58-b914-5b49be77eab0.png)
+
+**Análisis**
+
+La práctica muestra cómo utilizar procedimientos para imprimir mensajes en ensambla-dor. Y se obtuvieron los resultados deseados.
+
+**Conclusión**
+
+En conclusión, los procedimientos son una herramienta esencial en la programación en ensamblador ya que permiten escribir código modular y reutilizable. Cada vez sube mas el nivel y se aprende un poco más sobre el lenguaje de alto nivel.
 
