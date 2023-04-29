@@ -1,5 +1,8 @@
 # **PRACTICA 1 "IF"**
 
+[Practica1U3MBM.pdf](https://github.com/MaricarmenBirruete/Lenguaje-de-Interfaz/files/11358196/Practica1U3MBM.pdf)
+
+
 **Resumen**
 
 Esta práctica será de la comparación de dos números y mostrará el resultado en la terminal.
