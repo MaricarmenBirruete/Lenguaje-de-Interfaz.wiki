@@ -62,7 +62,9 @@ El programa entra en un bucle para que realice varias operaciones aritméticas c
 
 **Resultados**
  
-![image](https://user-images.githubusercontent.com/111895496/235280052-d6104f4f-e892-4076-8153-08e8750f8a2d.png)Análisis
+![image](https://user-images.githubusercontent.com/111895496/235280052-d6104f4f-e892-4076-8153-08e8750f8a2d.png)
+
+**Análisis**
 
 Se obtuvieron los resultados deseados.
 
